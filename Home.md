@@ -38,7 +38,7 @@ Includes a Report Card section where parents and teachers can monitor progress a
 - Cloud PaaS: Azure App Service
 - App front-end technology: Unity.
 - App back-end technology: Azure App Service.
-- Business logic programming language: C# & C++#.
+- Business logic programming language: C# & C++.
 - User interface (UI) programming language: Unity.
 - Integrated development environment (IDE): Visual Studio for Unity.
 - Code repository: GitHub for Unity.
