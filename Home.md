@@ -45,3 +45,11 @@ Includes a Report Card section where parents and teachers can monitor progress a
 - Azure serverless functions.
 - Google AdMob in-app ads.
 - Nuget.
+
+##  Android phone game play
+
+
+
+![Record-2022-11-06-16-47-20 (1) (2)](https://user-images.githubusercontent.com/112828951/200225953-d4a2ba33-2d2d-43fc-99c9-6c5a2af23212.gif)
+
+
