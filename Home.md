@@ -6,8 +6,38 @@
 
 #### 🖼️Game Screenshots
 
+<p align="center">
+	<strong>
+		<a>📽️Splash Screen</a>
+		•
+		<a>🐣First Screen</a>
+		•
+		<a>🏷️Name Screen </a>
+	</strong>
+</p>
+
 ![Screenshots-0](https://user-images.githubusercontent.com/112828951/200199076-ce73ce14-1490-4dbf-bbb1-c8cd463aede4.png)
+<p align="center">
+	<strong>
+		<a>🐓Intermediate Screen</a>
+		•
+		<a>❔Adjusting Questions Screen</a>
+		•
+		<a>📒Bingo Screen </a>
+	</strong>
+</p>
+
 ![Screenshots-1](https://user-images.githubusercontent.com/112828951/200199080-e98a8624-2b5e-411c-9cec-d2b7eaff0d7c.png)
+<p align="center">
+	<strong>
+		<a>🤔Hints Screen</a>
+		•
+		<a>⛽Pet Feeding Screen</a>
+		•
+		<a>🏁Report Card Screen </a>
+	</strong>
+</p>
+
 ![Screenshots-2](https://user-images.githubusercontent.com/112828951/200199085-deb1259b-71b9-43b7-995d-97f575fbae97.png)
 
 ### 📳Platforms
